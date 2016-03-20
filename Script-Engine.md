@@ -4,7 +4,6 @@ You won't have to worry much about syntax even if you are new to C# since the ed
 # Features #
 * **[coding tools](#coding-tools)**: the script editor highlights syntax errors as you type and displays a list of commands available in the current context.
 * **[debugging tools](#debugging-tools)**: when running a script, the IDE shows you the currently executed statement at any time and lets you execute the script statement by statement to help you track down problems.
-* **[[API Explorer|Bot API]]**: the API Explorer makes it easy to explore eve online memory contents to find exactly the data you need for your script. (The API commands available in the script engine are described on the [[Bot API|Bot API]] page.)
 
 ## coding tools ##
 ### recommendations and auto-completions ###
