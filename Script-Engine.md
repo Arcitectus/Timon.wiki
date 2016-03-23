@@ -16,15 +16,11 @@ You can filter the recommendation list by entering parts of a symbols name or ju
 ### assistance with c# syntax ###
 In case the script contains invalid syntax, the editor will underline the offending portion of the script and display a description of the error in a tooltip. In addition, a list with all C# errors and warnings is displayed in the "static diagnostic" section, each with a link which brings you right to the relevant location.
 
-![recommendations](image/IDE.staticerror.png)
-
 ## debugging tools ##
 ### current statement ###
 The next statement to be executed is highlighted in the editor when the script is running or pausing. The statement is also displayed together with a clickable link in the "current / last run"->"current state" section.
 ### single stepping ###
 when the script is paused you can use the "step" button to let the script execute statement by statement.
-
-![single stepping through script](image/IDE.singlestep.gif)
 
 ### breakpoints ###
 Using breakpoints, you can instruct the script engine to pause execution once it reaches a particular statement. This works without modifying the script code and can be done while the script is running or pausing.
